@@ -3,7 +3,7 @@ game 'gta5'
 
 --[[ Resource Infos ]]--
 author 'BigoZ'
-description 'Fix for GunShopSmall & Hornys'
+description 'Fix for GunShopSmall & Gabz Bahamas'
 version '1.0.0'
 contact 'https://discord.gg/fyF9UFKPZj'
 
